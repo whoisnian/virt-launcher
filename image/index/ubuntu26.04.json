@@ -5,22 +5,22 @@
     {
       "Arch": "amd64",
       "Source": "https://cloud-images.ubuntu.com/resolute/",
-      "Version": "20261108",
+      "Version": "20261129",
       "Account": "ubuntu",
-      "FileUrl": "https://cloud-images.ubuntu.com/resolute/20261108/resolute-server-cloudimg-amd64.img",
-      "HashUrl": "https://cloud-images.ubuntu.com/resolute/20261108/SHA256SUMS",
+      "FileUrl": "https://cloud-images.ubuntu.com/resolute/20261129/resolute-server-cloudimg-amd64.img",
+      "HashUrl": "https://cloud-images.ubuntu.com/resolute/20261129/SHA256SUMS",
       "HashFmt": "sha256sum:gnu",
-      "HashVal": "7b90593f5532b49b7e3fe3d2743f0d1f0d822e5b07cebcd8e00c0df8069ecab9"
+      "HashVal": "28e6cfe70a195c262710462f8047639f7948b48adcb4a3f1417fe1a53850ab6d"
     },
     {
       "Arch": "arm64",
       "Source": "https://cloud-images.ubuntu.com/resolute/",
-      "Version": "20261108",
+      "Version": "20261129",
       "Account": "ubuntu",
-      "FileUrl": "https://cloud-images.ubuntu.com/resolute/20261108/resolute-server-cloudimg-arm64.img",
-      "HashUrl": "https://cloud-images.ubuntu.com/resolute/20261108/SHA256SUMS",
+      "FileUrl": "https://cloud-images.ubuntu.com/resolute/20261129/resolute-server-cloudimg-arm64.img",
+      "HashUrl": "https://cloud-images.ubuntu.com/resolute/20261129/SHA256SUMS",
       "HashFmt": "sha256sum:gnu",
-      "HashVal": "cf3b8472b84e7de37cdc2d2e9a9bf82b3edf0ab97113a1422eff048f26688e2f"
+      "HashVal": "acb311a9343b123eab094ffd2bc21ba29dea96a39d40f24f0aff3feef1492a89"
     }
   ]
 }
