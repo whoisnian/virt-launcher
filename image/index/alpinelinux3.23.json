@@ -5,22 +5,22 @@
     {
       "Arch": "amd64",
       "Source": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/",
-      "Version": "3.23.5",
+      "Version": "3.23.8",
       "Account": "alpine",
-      "FileUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/generic_alpine-3.23.5-x86_64-bios-cloudinit-r0.qcow2",
-      "HashUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/generic_alpine-3.23.5-x86_64-bios-cloudinit-r0.qcow2.sha512",
+      "FileUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-r0.qcow2",
+      "HashUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-bios-cloudinit-r0.qcow2.sha512",
       "HashFmt": "sha512sum:raw",
-      "HashVal": "a4c1c301b2972e805df318a0b1f5effb3db7106932ecedc0222456aefe18453b5126ebee3f550db5ef9000c644f79a4394c6d3a8906d0ceb05350593e9c4a1c7"
+      "HashVal": "a25fda500f1dbce25a0283b5fe155cbc7da8718996664d5975b2747d9fb8e03bad332d973b04662aa59dc957c7c2098dbefea7cd5dd631fefcca82362b97d387"
     },
     {
       "Arch": "arm64",
       "Source": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/",
-      "Version": "3.23.5",
+      "Version": "3.23.8",
       "Account": "alpine",
-      "FileUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/generic_alpine-3.23.5-aarch64-uefi-cloudinit-r0.qcow2",
-      "HashUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/generic_alpine-3.23.5-aarch64-uefi-cloudinit-r0.qcow2.sha512",
+      "FileUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-r0.qcow2",
+      "HashUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-r0.qcow2.sha512",
       "HashFmt": "sha512sum:raw",
-      "HashVal": "1917d129cd3245403ad0bbcdfacca6f19244220f74e0ddf26103ebbcd4a391cc855816251266ddb4639ec315f0df1d5365e899147c8e9a5c318286f74cacef9f"
+      "HashVal": "bd1347e5d9647c581a8671e654c0f0702b5adf27c133907d9622ade39b6dd51688cecf0745f5bf408088372932d981346e3eaa86a30e6396ab088b3e5dc62452"
     }
   ]
 }

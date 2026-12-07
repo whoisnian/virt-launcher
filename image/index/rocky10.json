@@ -1,0 +1,26 @@
+{
+  "Name": "rocky10",
+  "Upstream": "https://rockylinux.org/download",
+  "Images": [
+    {
+      "Arch": "amd64",
+      "Source": "https://dl.rockylinux.org/pub/rocky/10/images/x86_64/",
+      "Version": "10.3-20261112.0",
+      "Account": "rocky",
+      "FileUrl": "https://dl.rockylinux.org/pub/rocky/10/images/x86_64/Rocky-10-GenericCloud-Base-10.3-20261112.0.x86_64.qcow2",
+      "HashUrl": "https://dl.rockylinux.org/pub/rocky/10/images/x86_64/Rocky-10-GenericCloud-Base-10.3-20261112.0.x86_64.qcow2.CHECKSUM",
+      "HashFmt": "sha256sum:bsd",
+      "HashVal": "68eae06d402c8b19e7dca06e85bdc43a3476089afa3ee20d93d0d43cf9871e9e"
+    },
+    {
+      "Arch": "arm64",
+      "Source": "https://dl.rockylinux.org/pub/rocky/10/images/aarch64/",
+      "Version": "10.3-20261112.0",
+      "Account": "rocky",
+      "FileUrl": "https://dl.rockylinux.org/pub/rocky/10/images/aarch64/Rocky-10-GenericCloud-Base-10.3-20261112.0.aarch64.qcow2",
+      "HashUrl": "https://dl.rockylinux.org/pub/rocky/10/images/aarch64/Rocky-10-GenericCloud-Base-10.3-20261112.0.aarch64.qcow2.CHECKSUM",
+      "HashFmt": "sha256sum:bsd",
+      "HashVal": "a690512d4f0a9bb8dc0d17f2727ec561aa28d16055bf0cd33bd7ac80529d545c"
+    }
+  ]
+}

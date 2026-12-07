@@ -5,22 +5,22 @@
     {
       "Arch": "amd64",
       "Source": "https://cdimage.debian.org/images/cloud/trixie/",
-      "Version": "20261130-2678",
+      "Version": "20261209-2687",
       "Account": "debian",
-      "FileUrl": "https://cdimage.debian.org/images/cloud/trixie/20261130-2678/debian-13-genericcloud-amd64-20261130-2678.qcow2",
-      "HashUrl": "https://cdimage.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS",
+      "FileUrl": "https://cdimage.debian.org/images/cloud/trixie/20261209-2687/debian-13-genericcloud-amd64-20261209-2687.qcow2",
+      "HashUrl": "https://cdimage.debian.org/images/cloud/trixie/20261209-2687/SHA512SUMS",
       "HashFmt": "sha512sum:gnu",
-      "HashVal": "f5bb8e84eb2b99de53f38b2cfaad68364bdcebace3007235c367678f03b628d18b09fc20ee214c25c85a6f3e6eb4cdb68fce9978337e8939ca1f35d76ecf8407"
+      "HashVal": "5edd7292735159fc16780bd3a4316e35a3efd1cfd0bf4f8696ebb59142c764d793a4b274bbae704c7cf63b8de8dc8bff03ac8ec2c4f6e1d5e7bd0d13607afb9b"
     },
     {
       "Arch": "arm64",
       "Source": "https://cdimage.debian.org/images/cloud/trixie/",
-      "Version": "20261130-2678",
+      "Version": "20261209-2687",
       "Account": "debian",
-      "FileUrl": "https://cdimage.debian.org/images/cloud/trixie/20261130-2678/debian-13-genericcloud-arm64-20261130-2678.qcow2",
-      "HashUrl": "https://cdimage.debian.org/images/cloud/trixie/20261130-2678/SHA512SUMS",
+      "FileUrl": "https://cdimage.debian.org/images/cloud/trixie/20261209-2687/debian-13-genericcloud-arm64-20261209-2687.qcow2",
+      "HashUrl": "https://cdimage.debian.org/images/cloud/trixie/20261209-2687/SHA512SUMS",
       "HashFmt": "sha512sum:gnu",
-      "HashVal": "8254d49dc756d25f7b0f4cf867eeef535882603734e8db258670da42e29cc58dc0c0b72792ae4be26a64aa75d9be80c608cba7e5928822f36394ea2b5ae7a050"
+      "HashVal": "ecb250c842fa90a6053f0c7c6967e114337b49cd293d5cca2bf2ae2944de706b18d7f2f32f7b8ed54fb73357c14609c8dea4314f5a0c79b5cf6835bcf72a4911"
     }
   ]
 }

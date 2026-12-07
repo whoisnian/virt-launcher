@@ -1,0 +1,26 @@
+{
+  "Name": "alpinelinux3.25",
+  "Upstream": "https://alpinelinux.org/cloud/",
+  "Images": [
+    {
+      "Arch": "amd64",
+      "Source": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/cloud/",
+      "Version": "3.25.0",
+      "Account": "alpine",
+      "FileUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-r0.qcow2",
+      "HashUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/cloud/alpine-3.25.0-x86_64-cloudinit-r0.qcow2.sha512",
+      "HashFmt": "sha512sum:raw",
+      "HashVal": "af5290eea096885627ee65ec2642cdcf5fcd7737dfc0cb6c2bf5a7a4089639ba9d49a6f07fe535f87715f5efa687403474017d75e219bb505bc0b838697d22b2"
+    },
+    {
+      "Arch": "arm64",
+      "Source": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/cloud/",
+      "Version": "3.25.0",
+      "Account": "alpine",
+      "FileUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/cloud/alpine-3.25.0-aarch64-cloudinit-r0.qcow2",
+      "HashUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/cloud/alpine-3.25.0-aarch64-cloudinit-r0.qcow2.sha512",
+      "HashFmt": "sha512sum:raw",
+      "HashVal": "aa75553feb2d73eceb6c53ff93f2f979de4fa397bb8f169fa32d933d9120b0f182f7f019759c8417efcb2e2793120dd46da1e9efe4ba61fbf480043c4a2d55f5"
+    }
+  ]
+}

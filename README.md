@@ -34,8 +34,6 @@ https://docs.openstack.org/image-guide/obtain-images.html
   https://gitlab.archlinux.org/archlinux/arch-boxes/-/issues/158
 * Unknown sha256sum for latest centos7.0 aarch64 image:  
   https://cloud.centos.org/centos/7/images/sha256sum.txt
-* Timeout 90s for systemd-journal-flush.service on centos-stream8 boot:  
-  Failed to start Flush Journal to Persistent Storage.
 * Timeout 3-4 minutes for cloud-init detecting datasource in alpinelinux if using FakeIP DNS:  
   [https://github.com/canonical/cloud-init/blob/main/cloudinit/util.py](https://github.com/canonical/cloud-init/blob/eb43d8e2d15809571b7ff7834ba1fc3584a05991/cloudinit/util.py#L1295)  
   `does-not-exist.example.com`, `example.invalid`, and `__cloud_init_expected_not_found__` should not be resolved by DNS server.
