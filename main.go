@@ -39,6 +39,9 @@ func main() {
 		return
 	}
 
+	if global.CFG.Wait <= 0 {
+		global.LOG.Fatalf(ctx, "invalid wait timeout: %v", global.CFG.Wait)
+	}
 	if global.CFG.Arch == "" {
 		global.LOG.Warnf(ctx, "automatically detect architecture: %s", runtime.GOARCH)
 		global.CFG.Arch = runtime.GOARCH

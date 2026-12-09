@@ -142,9 +142,10 @@ func WaitForVMOff(ctx context.Context) (output []byte, err error) {
 		return nil, nil
 	}
 
+	deadline := time.Now().Add(time.Duration(global.CFG.Wait) * time.Second)
 	spaceReg := regexp.MustCompile(`\s+`)
 	stateReg := regexp.MustCompile(`state.state=(\d+)`)
-	for range 40 {
+	for {
 		cmd := exec.Command(virshBinary, args...)
 		output, err = stdoutOrErrorWithStderr(ctx, cmd)
 		if err != nil {
@@ -158,6 +159,9 @@ func WaitForVMOff(ctx context.Context) (output []byte, err error) {
 		global.LOG.Infof(ctx, "wait for domain off. current state: %s", stateMap[string(matches[1])])
 		if bytes.Equal(matches[1], []byte("5")) {
 			return output, nil
+		}
+		if time.Now().After(deadline) {
+			break
 		}
 		time.Sleep(time.Second * 3)
 	}

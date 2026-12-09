@@ -21,6 +21,7 @@ type Config struct {
 	Arch string `flag:"arch,,The architecture of cloud image"`
 	Size string `flag:"s,20G,Resize guest vm disk image to"`
 	Boot string `flag:"boot,,Boot options for the guest vm"`
+	Wait int64  `flag:"wait,120,Timeout waiting for the guest to power off after initial boot (seconds)"`
 	Cpum string `flag:"cpum,,CPU model and features for the guest vm"`
 	Cpu  string `flag:"cpu,1,Number of vCPUs for the guest vm"`
 	Mem  string `flag:"mem,1024,Memory allocated to the guest vm"`
