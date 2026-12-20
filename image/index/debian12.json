@@ -5,22 +5,22 @@
     {
       "Arch": "amd64",
       "Source": "https://cdimage.debian.org/images/cloud/bookworm/",
-      "Version": "20261209-2687",
+      "Version": "20261217-2695",
       "Account": "debian",
-      "FileUrl": "https://cdimage.debian.org/images/cloud/bookworm/20261209-2687/debian-12-genericcloud-amd64-20261209-2687.qcow2",
-      "HashUrl": "https://cdimage.debian.org/images/cloud/bookworm/20261209-2687/SHA512SUMS",
+      "FileUrl": "https://cdimage.debian.org/images/cloud/bookworm/20261217-2695/debian-12-genericcloud-amd64-20261217-2695.qcow2",
+      "HashUrl": "https://cdimage.debian.org/images/cloud/bookworm/20261217-2695/SHA512SUMS",
       "HashFmt": "sha512sum:gnu",
-      "HashVal": "b2d62a18c4b9101f7c554b23488933d8bd7dffcfc5c0da3126b541601381bab4cd63fd12c75b25dd1cd3fbbcc43a98f796815daedd8f0e73c96e504c047292ab"
+      "HashVal": "13fdbdd402156a8ba32e985c5fdf25288d6be4e0adb24a99ae3201335d0ccc960cdb484dcb9378ed7706cf56f3294bba74a4e81e2def278f3e7881abbd16d368"
     },
     {
       "Arch": "arm64",
       "Source": "https://cdimage.debian.org/images/cloud/bookworm/",
-      "Version": "20261209-2687",
+      "Version": "20261217-2695",
       "Account": "debian",
-      "FileUrl": "https://cdimage.debian.org/images/cloud/bookworm/20261209-2687/debian-12-genericcloud-arm64-20261209-2687.qcow2",
-      "HashUrl": "https://cdimage.debian.org/images/cloud/bookworm/20261209-2687/SHA512SUMS",
+      "FileUrl": "https://cdimage.debian.org/images/cloud/bookworm/20261217-2695/debian-12-genericcloud-arm64-20261217-2695.qcow2",
+      "HashUrl": "https://cdimage.debian.org/images/cloud/bookworm/20261217-2695/SHA512SUMS",
       "HashFmt": "sha512sum:gnu",
-      "HashVal": "d0d422721265b17f46563cbf02f9ee0b58662619f6502dd4fb79933d7f67514ba6bea67f4c92461161e348a67d6c65892962cf20e59301455849d253922d5069"
+      "HashVal": "6222af86c153874ab682f2b9f440934eff3f15a4cc1e0066f85339d05bd3a9f871de21935fe4be91a16b4738e3edf3659f0c4ebe5e722f4f96cd44842af8828c"
     }
   ]
 }

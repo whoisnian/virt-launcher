@@ -5,22 +5,22 @@
     {
       "Arch": "amd64",
       "Source": "https://cloud-images.ubuntu.com/noble/",
-      "Version": "20261017",
+      "Version": "20261215",
       "Account": "ubuntu",
-      "FileUrl": "https://cloud-images.ubuntu.com/noble/20261017/noble-server-cloudimg-amd64.img",
-      "HashUrl": "https://cloud-images.ubuntu.com/noble/20261017/SHA256SUMS",
+      "FileUrl": "https://cloud-images.ubuntu.com/noble/20261215/noble-server-cloudimg-amd64.img",
+      "HashUrl": "https://cloud-images.ubuntu.com/noble/20261215/SHA256SUMS",
       "HashFmt": "sha256sum:gnu",
-      "HashVal": "04e8f2461a16a44e78a370284471f29616cdd9baf1893df25807b71f985b6c94"
+      "HashVal": "8b30889c4dd7210ebb9a875fb57ea0a678064afcbeea2c73fc921352dacf8757"
     },
     {
       "Arch": "arm64",
       "Source": "https://cloud-images.ubuntu.com/noble/",
-      "Version": "20261017",
+      "Version": "20261215",
       "Account": "ubuntu",
-      "FileUrl": "https://cloud-images.ubuntu.com/noble/20261017/noble-server-cloudimg-arm64.img",
-      "HashUrl": "https://cloud-images.ubuntu.com/noble/20261017/SHA256SUMS",
+      "FileUrl": "https://cloud-images.ubuntu.com/noble/20261215/noble-server-cloudimg-arm64.img",
+      "HashUrl": "https://cloud-images.ubuntu.com/noble/20261215/SHA256SUMS",
       "HashFmt": "sha256sum:gnu",
-      "HashVal": "50e24e1fb79e89116e939d90aa7738f7af48c442fa1bc2510131e0b39c50348e"
+      "HashVal": "988fa609ca9078ab9374d7574adb0c86ff108340a1afd24e1131018dcf9fb6c5"
     }
   ]
 }

@@ -5,12 +5,12 @@
     {
       "Arch": "amd64",
       "Source": "https://geo.mirror.pkgbuild.com/images/",
-      "Version": "20261201.633489",
+      "Version": "20261215.640028",
       "Account": "arch",
-      "FileUrl": "https://geo.mirror.pkgbuild.com/images/v20261201.633489/Arch-Linux-x86_64-cloudimg-20261201.633489.qcow2",
-      "HashUrl": "https://geo.mirror.pkgbuild.com/images/v20261201.633489/Arch-Linux-x86_64-cloudimg-20261201.633489.qcow2.SHA256",
+      "FileUrl": "https://geo.mirror.pkgbuild.com/images/v20261215.640028/Arch-Linux-x86_64-cloudimg-20261215.640028.qcow2",
+      "HashUrl": "https://geo.mirror.pkgbuild.com/images/v20261215.640028/Arch-Linux-x86_64-cloudimg-20261215.640028.qcow2.SHA256",
       "HashFmt": "sha256sum:gnu",
-      "HashVal": "5f4797b16fa8a3eb8a0fcb1bb14ba779e5f229122a23c605715ad43a4d57f361"
+      "HashVal": "3de1de012f79d1a1f7b06be245563f37074f02502361016419e3dcb35e64cb29"
     }
   ]
 }
